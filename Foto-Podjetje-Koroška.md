@@ -6,5 +6,7 @@ Foto podjetje Koroška je dobro uporabiti predvsem zaradi cen. Cene so proti kon
 
 # Kontakt
 Lokacija: Javornik 20, 2390 Ravne na Koroškem
+
 Email: fotopodjetjekoroska@gmail.com
+
 Telefon: 02 82 39 867
